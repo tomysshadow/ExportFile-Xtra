@@ -860,7 +860,7 @@ STDMETHODIMP TStdXtra_IMoaRegister::Register(
 
 		const char* VER_MAJORVERSION_STRING = "0";
 		const char* VER_MINORVERSION_STRING = "5";
-		const char* VER_BUGFIXVERSION_STRING = "7";
+		const char* VER_BUGFIXVERSION_STRING = "8";
 
 		const size_t VERSION_STRING_SIZE = min(256, kMoaMmMaxXtraMessageTable);
 		char versionString[VERSION_STRING_SIZE] = "";
